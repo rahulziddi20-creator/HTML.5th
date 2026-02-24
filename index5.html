@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><center><mark>Student Data Collection Form</mark></center></h1>
+    <p><center><b> Please fill all the details carefully.</b>
+        <i> All fields are mandatory.</i><u> Make sure information is correct.</u> </center></p>
+    <hr>
+    <form>
+        <fieldset> 
+            <legend><b>Personal Information</b></legend>
+            <label>Full Name:</label>
+            <input type = "Text" placeholder = "Enter your name"><br><br>
+            <label>Email:</label>
+            <input type="Text" placeholder="Enter your email"><br><br>
+            <label>Password:</label>
+            <input type="password" placeholder="Enter your Password"><br><br>
+            <label>Age:</label>
+            <input type="number"><br><br>
+            <label>Date of birth:</label>
+            <input type="date" id="dob" name="dob"><br><br>
+            <label>Upload photo:</label>
+            <input type="file" id="photo" name="photo">
+            <br><br>
+        </fieldset>
+    <fieldset>
+            
+
+            <legend><b>Academic Information</b></legend><label>Branch:</label>
+            <input type="radio" id="bca" name="branch" value="BCA">
+            <label for="bca">BCA</label>
+
+            <input type="radio" id="btech" name="branch" value="BTech">
+            <label for="btech">B.Tech</label>
+            <br><br>
+
+            <label>Skills:</label>
+            <input type="checkbox" id="html" name="skill" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skill" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="js" name="skill" value="js">
+            <label for="js">JavaScript</label>
+
+            <input type="checkbox" id="python" name="skill" value="python">
+            <label for="python">Python</label>
+            <br><br>
+
+            <label for="year">Select Year:</label>
+            <select id="year" name="year">
+                <option value="">--Select Year--</option>
+                <option value="1st">1st Year</option>
+                <option value="2nd">2nd Year</option>
+                <option value="3rd">3rd Year</option>
+                <option value="4th">4th Year</option>
+            </select>
+            <br><br>
+
+            <label for="portfolio">Portfolio URL:</label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://example.com">
+            <br><br>
+
+            <label for="studytime">Study Time:</label>
+            <input type="time" id="studytime" name="studytime">
+            <br><br>
+
+            <label for="week">Preferred Week:</label>
+            <input type="week" id="week" name="week">
+            <br><br>
+
+            <label for="month">Preferred Month:</label>
+            <input type="month" id="month" name="month">
+            <br><br>
+
+            <label for="admission">Date &amp; Time of Admission:</label>
+            <input type="datetime-local" id="admission" name="admission">
+            <br><br>
+         </fieldset>
+         <fieldset>
+            <legend><b>Feedback Section</b></legend>
+
+            <label for="rating">Rate Your HTML Knowledge (0-10):</label>
+            <input type="range" id="rating" name="rating" min="0" max="10">
+            <br><br>
+
+            <label for="message">Write Your Feedback:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" placeholder="Write your feedback here..."></textarea>
+            <br><br>
+
+            <p>
+                <mark>Note:</mark> 
+                <small>Range is between 0 to 10.</small>
+            </p>
+
+        </fieldset> 
+        <center>
+            <input type="submit" value="Submit Form">
+            <input type="reset" value="Reset Form">
+        </center> 
+        <p align="center">
+        <strong>Thank you for registering!</strong> 
+        <em>We will contact you soon.</em>      
+
+
+
+
+
+
+    </form>
+        
+</body>
+</html>
